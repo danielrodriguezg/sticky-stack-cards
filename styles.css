@@ -1,0 +1,7 @@
+/* sticky-stack-cards: la siguiente tarjeta se monta sobre la anterior. Ajusta --stack-top (alto de tu barra fija) y --stack-step. */
+.stack{position:sticky;top:calc(var(--stack-top,0px) + var(--i,0) * var(--stack-step,12px))}
+@supports (animation-timeline: view()){
+  .stack > *{animation:stack-sink linear both;animation-timeline:view();animation-range:exit-crossing 0% exit-crossing 100%}
+  @keyframes stack-sink{to{transform:scale(.94);filter:brightness(.94)}}
+}
+@media (prefers-reduced-motion:reduce){.stack{position:relative;top:auto!important}.stack > *{animation:none}}
