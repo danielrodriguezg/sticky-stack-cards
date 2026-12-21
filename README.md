@@ -2,6 +2,8 @@
 
 Tarjetas apiladas para React: al hacer scroll, cada tarjeta se queda fija (`position: sticky`) y la siguiente se monta encima, con un escalón en el borde superior. Sin dependencias, solo `react` (>=18) como peer.
 
+<img src="https://raw.githubusercontent.com/danielrodriguezg/sticky-stack-cards/main/docs/demo.gif" width="360" alt="Tres tarjetas de colores: al hacer scroll, cada una se monta sobre la anterior y deja visible su borde superior">
+
 ## Uso
 
 ```bash
